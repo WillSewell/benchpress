@@ -1,0 +1,6 @@
+packages:
+  - .
+resolver: nightly-2026-12-07
+# Nightly still uses GHC 9.12. GHC 9.14.2 ships base-4.22.1.0.
+compiler: ghc-9.14.2
+compiler-check: match-exact

@@ -3,24 +3,10 @@
 # For more information, please see the documentation at:
 #   https://docs.haskellstack.org/en/stable/topics/lock_files
 
-packages:
-- completed:
-    hackage: base-4.21.0.0@sha256:19f3c03cb3d0783e8e23370cfbf14f71e3a14aa90dc9a7a9fef79fca535671ef,9312
-    pantry-tree:
-      sha256: 9370c8e438b64108ce42ff1d235e228390866f6655d75e7bfa501703d6cfb98b
-      size: 16878
-  original:
-    hackage: base-4.21.0.0
-- completed:
-    hackage: time-1.15@sha256:e96c2f73330c2907ac8c41ea45bd2bd7476e34f80ef8feabedaa34ed0f4fed94,7472
-    pantry-tree:
-      sha256: a0236deee889895790315a4fbc0a330e6f10912c5a7a121bd1637673c05a6301
-      size: 7549
-  original:
-    hackage: time-1.15
+packages: []
 snapshots:
 - completed:
-    sha256: f6f04b02af7c4d80833ea767dbe591075a4b19f72d187c16de6b5d1130287cd5
-    size: 675542
-    url: https://raw.githubusercontent.com/commercialhaskell/stackage-snapshots/master/nightly/2025/8/8.yaml
-  original: nightly-2025-08-08
+    sha256: 54d96d7f7b73fac39a82d73c3211c3436065cfdfa045061ffcadcf881bc40a07
+    size: 731898
+    url: https://raw.githubusercontent.com/commercialhaskell/stackage-snapshots/master/lts/24/70.yaml
+  original: lts-24.70
