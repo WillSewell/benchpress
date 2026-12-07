@@ -14,13 +14,14 @@ build-type:     Simple
 cabal-version:  >= 1.10
 category:       Testing
 homepage:       https://github.com/WillSewell/benchpress
+tested-with:    GHC == 9.14.2
 
 library
   exposed-modules:  Test.BenchPress
 
   other-modules:  Math.Statistics
 
-  build-depends:  base >= 2.0 && < 4.22,
+  build-depends:  base >= 2.0 && < 4.23,
                   mtl >= 1 && < 2.4,
                   time >= 1 && < 1.16
 
@@ -37,7 +38,7 @@ executable example
 
   hs-source-dirs:  example, .
 
-  build-depends:  base >= 2.0 && < 4.22,
+  build-depends:  base >= 2.0 && < 4.23,
                   bytestring >= 0.12 && < 0.13,
                   time >= 1 && < 1.16
 
