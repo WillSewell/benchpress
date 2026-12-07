@@ -14,7 +14,7 @@ build-type:     Simple
 cabal-version:  >= 1.10
 category:       Testing
 homepage:       https://github.com/WillSewell/benchpress
-tested-with:    GHC == 9.10.3, GHC == 9.14.2
+tested-with:    GHC == 9.14.2
 
 library
   exposed-modules:  Test.BenchPress
